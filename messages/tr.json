@@ -1,0 +1,88 @@
+{
+  "Navbar": {
+    "about": "Hakkımızda",
+    "diseases": "Hastalıklar",
+    "faq": "SSS",
+    "book_appointment": "Randevu Al"
+  },
+  "Hero": {
+    "title": "Çocukların Ruh Sağlığını ve Gelişimini Destekliyoruz",
+    "subtitle": "Çocuklardaki gelişimsel ve psikolojik zorluklar için şefkatli bakım sağlayan uzman çocuk psikiyatristi.",
+    "cta_primary": "Dr. Eşref'e Danışın",
+    "cta_secondary": "Uzmanlığımız"
+  },
+  "About": {
+    "title": "Çocuğunuzun Parlak Geleceği İçin Uzman Bakım",
+    "description": "Dr. Eşref, çocukların davranışsal, duygusal ve gelişimsel zorlukları sabır ve bilim odaklı terapi ile aşmalarına yardımcı olmaya odaklanmış bir çocuk psikiyatristidir.",
+    "years_exp": "Yıllık Deneyim",
+    "children_helped": "Yardım Edilen Çocuk"
+  },
+  "Features": {
+    "title": "Neden Dr. Eşref?",
+    "f1": { "title": "Çocuk Odaklı", "desc": "Çocuğunuzun benzersiz kişiliğine ve ihtiyaçlarına göre tasarlanmış terapi." },
+    "f2": { "title": "Aile Desteği", "desc": "Destekleyici bir ev ortamı sağlamak için ebeveynlerle yakından çalışıyoruz." },
+    "f3": { "title": "Güvenli Alan", "desc": "Çocukların kendilerini evlerinde hissettikleri sıcak, baskısız bir klinik ortamı." },
+    "f4": { "title": "Bilimsel Yaklaşım", "desc": "Çocuğun gelişimi için en iyi sonuçları sağlamak adına en son psikiyatrik araştırmaları kullanıyoruz." }
+  },
+  "Diseases": {
+    "title": "Çocukların Zorlukları Aşması İçin Güç Vermek",
+    "subtitle": "Davranışsal ve gelişimsel durumlar için profesyonel tedavi.",
+    "d4": { "title": "Gelişimsel Destek", "desc": "Otizm spektrumu ve konuşma gecikmeleri için kapsamlı değerlendirme ve terapi." }
+  },
+  "DiseaseDetails": {
+    "adhd": {
+      "title": "DEHB ve Öğrenme Gecikmeleri",
+      "overview": "Dikkat eksikliği/hiperaktivite bozukluğu (DEHB), milyonlarca çocuğu etkileyen ve genellikle yetişkinliğe kadar devam eden kronik bir durumdur.",
+      "symptoms": ["Odaklanmada zorluk", "Aşırı hareketlilik ve huzursuzluk", "Dürtüsel davranışlar", "Okul performansında düşüş"],
+      "therapy": "Bilişsel Davranışçı Terapi (BDT), ebeveyn koçluğu ve uzmanlaşmış okul desteğini içeren bütünleşik bir yaklaşım izliyoruz."
+    },
+    "bedwetting": {
+      "title": "Noktünal Enürezis",
+      "overview": "Yatak ıslatma, kuru kalması beklenen yaşa gelmiş çocuklarda uyku sırasında istemsiz idrar kaçırmadır.",
+      "symptoms": ["Sık yatak ıslatma", "Utanç ve kaygı duyguları", "Uyku bozuklukları"],
+      "therapy": "Çocuğunun özgüvenini geliştirmek için davranış değişikliği tekniklerine, mesane egzersizlerine ve psikolojik desteğe odaklanıyoruz."
+    },
+    "fears": {
+      "title": "Çocukluk Korkuları ve Kaygı",
+      "overview": "Kaygı ve korkular gelişimsel büyümenin normal bir parçasıdır, ancak şiddetli hale geldiklerinde ve günlük hayatı engellediklerinde profesyonel müdahale önerilir.",
+      "symptoms": ["Ayrılık kaygısı", "Tekrarlayan kabuslar", "Sosyal durumlardan kaçınma", "Baş ağrısı veya mide ağrısı gibi fiziksel belirtiler"],
+      "therapy": "Çocukların korkularıyla yüzleşmelerine yardımcı olmak için aşamalı maruz bırakma teknikleri, gevşeme egzersizleri ve oyun terapisi kullanıyoruz."
+    },
+    "developmental": {
+      "title": "Gelişimsel Destek",
+      "overview": "Gelişimsel gecikmeler, Otizm Spektrumu ve konuşma gecikmeleri gibi çocukların tam potansiyellerine ulaşmak için yoğun destek programlarına ihtiyaç duyduğu durumları içerir.",
+      "symptoms": ["Sosyal iletişimde zorluk", "Dil gelişiminde gecikmeler", "Tekrarlayan davranışlar", "Akranlarla etkileşimde zorluk"],
+      "therapy": "Beceri geliştirme programları, konuşma terapisi ve size özel erken müdahale planları sunuyoruz."
+    }
+  },
+  "FAQ": {
+    "title": "Sıkça Sorulan Sorular",
+    "q1": { "question": "Çocuk Psikiyatrisi Nedir?", "answer": "Çocuk ve ergenlerdeki davranışsal ve duygusal bozuklukları teşhis ve tedavi etmeye odaklanan tıbbi bir uzmanlık alanıdır." },
+    "q2": { "question": "Çocuğumun yardıma ihtiyacı olup olmadığını nasıl anlarım?", "answer": "Davranış, ruh hali veya okul performansında kalıcı değişiklikler fark ederseniz, bir danışmanlık önerilir." },
+    "q3": { "question": "Tedavi ilaçsız mı?", "answer": "Davranış terapisine ve psikolojik desteğe öncelik veriyoruz. İlaç sadece kesinlikle gerekli olduğunda ve ebeveynlerle tartışılarak değerlendirilir." },
+    "q4": { "question": "Çevrimiçi danışmanlık sunuyor musunuz?", "answer": "Evet, rahatınız için güvenli ve emniyetli tele-psikiyatri seansları sunuyoruz." }
+  },
+  "Footer": {
+    "description": "Uzman psikolojik bakım ve gelişimsel destek yoluyla çocukların ve ailelerin gelişmesine yardımcı olmaya adanmıştır.",
+    "quick_links": "Hızlı Bağlantılar",
+    "about": "Hakkımızda",
+    "diseases": "Hastalıklar",
+    "faq": "SSS",
+    "contact": "İletişim",
+    "phone": "Telefon",
+    "email": "E-posta",
+    "address": "Adres",
+    "working_hours": "Klinik Saatleri",
+    "weekdays": "Pzt - Cuma",
+    "weekend": "Cumartesi - Pazar",
+    "rights_reserved": "Tüm hakları saklıdır",
+    "follow_us": "Bizi Takip Edin",
+    "book_now_cta": "Şimdi Randevu Al",
+    "contact_tagline": "Çocuğunuzun iyiliği için buradayız.",
+    "instagram": "Instagram",
+    "facebook": "Facebook"
+  },
+  "Loader": {
+    "message": "Çocuğunuzun geleceği için çalışıyoruz..."
+  }
+}

@@ -1,26 +1,77 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@theme {
+  --color-background: #ffffff;
+  --color-foreground: #1c2b36; /* Dark Blue-Gray */
+  
+  --color-card: #ffffff;
+  --color-card-foreground: #1c2b36;
+  
+  --color-popover: #ffffff;
+  --color-popover-foreground: #1c2b36;
+  
+  /* Primary Teal & Secondary Orange */
+  --color-primary: #00adb5; /* Teal */
+  --color-primary-foreground: #ffffff;
+  
+  --color-secondary: #ffd2a1; /* Soft Orange */
+  --color-secondary-foreground: #3d3021;
+  
+  --color-muted: #f4f7f8;
+  --color-muted-foreground: #64748b;
+  
+  --color-accent: #e0f2f1;
+  --color-accent-foreground: #004d40;
+  
+  --color-destructive: #ef4444;
+  --color-destructive-foreground: #ffffff;
+  
+  --color-border: #e2e8f0;
+  --color-input: #e2e8f0;
+  --color-ring: #00adb5;
+  
+  --radius-lg: 1rem;
+  --radius-md: calc(1rem - 2px);
+  --radius-sm: calc(1rem - 4px);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+@keyframes border-beam {
+  0% { stroke-dashoffset: 100%; }
+  100% { stroke-dashoffset: -100%; }
+}
+
+.border-beam-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 20;
+}
+
+.border-beam-path {
+  fill: none;
+  stroke: var(--color-primary);
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-dasharray: 200 600;
+  stroke-dashoffset: 0;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  rx: 2.5rem; /* Matches card corners */
+}
+
+.group:hover .border-beam-path {
+  opacity: 1;
+  animation: border-beam 3s linear infinite;
 }

@@ -1,0 +1,88 @@
+{
+  "Navbar": {
+    "about": "About Us",
+    "diseases": "Conditions",
+    "faq": "FAQ",
+    "book_appointment": "Book Appointment"
+  },
+  "Hero": {
+    "title": "Supporting Children's Mental Health & Growth",
+    "subtitle": "Expert pediatric psychiatrist providing compassionate care for developmental and psychological challenges in children.",
+    "cta_primary": "Consult Dr. Ashraf",
+    "cta_secondary": "Our Expertise"
+  },
+  "About": {
+    "title": "Specialized Care for Your Child's Bright Future",
+    "description": "Dr. Ashraf is a dedicated pediatric psychiatrist focused on helping children overcome behavioral, emotional, and developmental challenges with patience and science-backed therapy.",
+    "years_exp": "Years of Experience",
+    "children_helped": "Children Helped"
+  },
+  "Features": {
+    "title": "Why Choose Dr. Ashraf?",
+    "f1": { "title": "Child-Centered", "desc": "Therapy designed around your child's unique personality and needs." },
+    "f2": { "title": "Family Support", "desc": "We work closely with parents to provide a supportive home environment." },
+    "f3": { "title": "Safe Space", "desc": "A warm, pressure-free clinic environment where kids feel at home." },
+    "f4": { "title": "Scientific Approach", "desc": "Utilizing latest psychiatric research to ensure best outcomes for child growth." }
+  },
+  "Diseases": {
+    "title": "Empowering Children to Overcome Challenges",
+    "subtitle": "Professional treatment for behavioral and developmental conditions.",
+    "d4": { "title": "Developmental Support", "desc": "Comprehensive evaluation and therapy for autistic spectrum and speech delays." }
+  },
+  "DiseaseDetails": {
+    "adhd": {
+      "title": "ADHD & Learning Delays",
+      "overview": "Attention-deficit/hyperactivity disorder (ADHD) is a chronic condition that affects millions of children and often continues into adulthood.",
+      "symptoms": ["Difficulty sustaining focus", "Excessive activity and restlessness", "Impulsive behaviors", "Decline in school performance"],
+      "therapy": "We follow an integrated approach including Cognitive Behavioral Therapy (CBT), parent coaching, and specialized school support."
+    },
+    "bedwetting": {
+      "title": "Nocturnal Enuresis",
+      "overview": "Bedwetting is involuntary urination during sleep in children who have reached an age where staying dry is expected.",
+      "symptoms": ["Frequent wet beds", "Feelings of embarrassment and anxiety", "Sleep disturbances"],
+      "therapy": "We focus on behavioral modification techniques, bladder exercises, and psychological support to build the child's self-confidence."
+    },
+    "fears": {
+      "title": "Childhood Fears & Anxiety",
+      "overview": "Anxiety and fears are a normal part of developmental growth, but when they become severe and impede daily life, professional intervention is recommended.",
+      "symptoms": ["Separation anxiety", "Recurring nightmares", "Avoidance of social situations", "Physical symptoms like headaches or stomach aches"],
+      "therapy": "We use graduated exposure techniques, relaxation exercises, and play therapy to help children face their fears."
+    },
+    "developmental": {
+      "title": "Developmental Support",
+      "overview": "Developmental delays include conditions like Autism Spectrum and speech delays, where children need intensive support programs to reach their full potential.",
+      "symptoms": ["Difficulty in social communication", "Language development delays", "Repetitive behaviors", "Difficulty interacting with peers"],
+      "therapy": "We provide skill development programs, speech therapy, and tailored early intervention plans."
+    }
+  },
+  "FAQ": {
+    "title": "Common Questions",
+    "q1": { "question": "What is Pediatric Psychiatry?", "answer": "It is a medical specialty focused on diagnosing and treating behavioral and emotional disorders in children and adolescents." },
+    "q2": { "question": "How do I know if my child needs help?", "answer": "If you notice persistent changes in behavior, mood, or school performance, a consultation is recommended." },
+    "q3": { "question": "Is the treatment drug-free?", "answer": "We prioritize behavioral therapy and psychological support. Medication is only considered when absolutely necessary and always discussed with parents." },
+    "q4": { "question": "Do you offer online consultations?", "answer": "Yes, we provide safe and secure tele-psychiatry sessions for your convenience." }
+  },
+  "Footer": {
+    "description": "Dedicated to helping children and families thrive through expert psychological care and developmental support.",
+    "quick_links": "Quick Links",
+    "about": "About Us",
+    "diseases": "Conditions",
+    "faq": "FAQ",
+    "contact": "Contact Us",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "working_hours": "Clinic Hours",
+    "weekdays": "Sun - Thu",
+    "weekend": "Fri - Sat",
+    "rights_reserved": "All rights reserved",
+    "follow_us": "Follow Us",
+    "book_now_cta": "Book a Session Now",
+    "contact_tagline": "We're here for your child's well-being.",
+    "instagram": "Instagram",
+    "facebook": "Facebook"
+  },
+  "Loader": {
+    "message": "Caring for your child's future..."
+  }
+}
